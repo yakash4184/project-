@@ -1,0 +1,23 @@
+[
+  {
+    "type": "OSINT",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "description": "Public procurement records align with surge shipping patterns in the district.",
+    "imageUrl": "https://placehold.co/600x400/11243a/f7f7f2?text=OSINT+Paris"
+  },
+  {
+    "type": "HUMINT",
+    "lat": 31.2304,
+    "lng": 121.4737,
+    "description": "Trusted source reports restricted-access deliveries increasing over the last week.",
+    "imageUrl": "https://placehold.co/600x400/193549/f7f7f2?text=HUMINT+Shanghai"
+  },
+  {
+    "type": "IMINT",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "description": "Imagery review identifies new rooftop shadow patterns consistent with mounted hardware.",
+    "imageUrl": "https://placehold.co/600x400/7b1e24/f7f7f2?text=IMINT+Istanbul"
+  }
+]
